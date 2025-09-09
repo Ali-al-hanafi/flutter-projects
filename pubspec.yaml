@@ -1,0 +1,30 @@
+name: responsiveness_and_adoptiveness
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_glow: ^0.3.0
+  font_awesome_flutter: ^10.5.0
+  flutter_inner_shadow: 0.0.1
+  glass_kit: ^4.0.1
+  flutter_neumorphic_plus: ^3.5.0
+  glossy: ^0.0.5
+  flutter_acrylic: ^1.1.0
+  liquid_glass_renderer: ^0.1.1-dev.10
+  curved_navigation_bar: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/door.jpg
