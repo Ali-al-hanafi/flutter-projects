@@ -23,14 +23,13 @@ class _MainAppState extends State<MainApp> {
         backgroundColor: const Color.fromARGB(255, 231, 225, 225),
         appBar: AppBar(
           title: const Text(
-            "Form Validation",
+            "Calculator",
             style: TextStyle(color: Colors.white),
           ),
           centerTitle: true,
-          backgroundColor: Colors.teal,
+          backgroundColor: Colors.amber,
         ),
         body: body,
-        drawer: Drawer(),
       ),
     );
   }
